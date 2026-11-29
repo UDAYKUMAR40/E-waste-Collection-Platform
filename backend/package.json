@@ -26,8 +26,8 @@
   "devDependencies": {
     "@types/bcryptjs": "^2.4.6",
     "@types/jsonwebtoken": "^9.0.9",
-    "@types/node": "^22.14.1",
-    "@types/react": "^19.1.2",
+    "@types/node": "^20.17.6",
+    "@types/react": "^19.3.3",
     "prisma": "^6.6.0",
     "typescript": "^5.8.3"
   },
