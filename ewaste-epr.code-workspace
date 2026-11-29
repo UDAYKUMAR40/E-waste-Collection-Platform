@@ -1,0 +1,7 @@
+{
+  "folders": [
+    { "name": "Frontend (React)", "path": "frontend" },
+    { "name": "Backend (Next.js API)", "path": "backend" }
+  ],
+  "settings": { "files.exclude": { "**/node_modules": true, "**/.next": true } }
+}
